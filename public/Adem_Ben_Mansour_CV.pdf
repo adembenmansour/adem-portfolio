@@ -1,0 +1,55 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >> endobj
+4 0 obj << /Length 2900 >> stream
+BT /F2 16 Tf 48 760 Td (ADEM BEN MANSOUR) Tj ET
+BT /F2 11 Tf 48 742 Td (Network Engineering | Cloud Computing | DevOps) Tj ET
+BT /F1 9.5 Tf 48 727 Td (ISIMA - University of Monastir, Tunisia) Tj ET
+BT /F1 9.5 Tf 48 713.5 Td (Email: adembenmansour99@gmail.com | GitHub: github.com/adembenmansour) Tj ET
+BT /F1 9.5 Tf 48 700 Td (LinkedIn: linkedin.com/in/adem-ben-mansour-ba890a251) Tj ET
+BT /F1 9.5 Tf 48 686.5 Td (------------------------------------------------------------------------) Tj ET
+BT /F1 9.5 Tf 48 673 Td (SUMMARY) Tj ET
+BT /F1 9.5 Tf 48 659.5 Td (Master's student in Network Engineering passionate about cloud technologies,) Tj ET
+BT /F1 9.5 Tf 48 646 Td (secure networks, infrastructure automation, and reliable digital solutions.) Tj ET
+BT /F1 9.5 Tf 48 632.5 Td () Tj ET
+BT /F1 9.5 Tf 48 619 Td (EDUCATION) Tj ET
+BT /F1 9.5 Tf 48 605.5 Td (- Master's Degree in Network Engineering | ISIMA, Univ. of Monastir \(2025 - Present\)) Tj ET
+BT /F1 9.5 Tf 48 592 Td (- Bachelor's Degree in Computer Science \(GLSI\) | ISIMA \(2022 - 2025\)) Tj ET
+BT /F1 9.5 Tf 48 578.5 Td (- Baccalaureate in Computer Science | Tunisia \(2022\)) Tj ET
+BT /F1 9.5 Tf 48 565 Td () Tj ET
+BT /F1 9.5 Tf 48 551.5 Td (EXPERIENCE) Tj ET
+BT /F1 9.5 Tf 48 538 Td (- Software Engineering Intern | Groupe El Messa \(Feb 2025 - Jun 2025\)) Tj ET
+BT /F1 9.5 Tf 48 524.5 Td (  Microservices educational platform, API Gateway, RabbitMQ, REST APIs.) Tj ET
+BT /F1 9.5 Tf 48 511 Td (- Web Developer Intern | Elite Council Consulting \(Jul 2024 - Aug 2024\)) Tj ET
+BT /F1 9.5 Tf 48 497.5 Td (  Hotel booking platform with React.js, Spring Boot, payment & multi-admin.) Tj ET
+BT /F1 9.5 Tf 48 484 Td () Tj ET
+BT /F1 9.5 Tf 48 470.5 Td (KEY PROJECTS) Tj ET
+BT /F1 9.5 Tf 48 457 Td (- RICHA: Cloud-Native E-commerce \(React, Node.js, MongoDB, K8s, Terraform, Ansible\)) Tj ET
+BT /F1 9.5 Tf 48 443.5 Td (- Jenkins CI/CD Pipeline \(Jenkins, GitHub, Python, Flask, Docker\)) Tj ET
+BT /F1 9.5 Tf 48 430 Td (- Secure VPN & QoS Network Analysis \(Linux, OpenVPN, Wireshark, iperf3, Python\)) Tj ET
+BT /F1 9.5 Tf 48 416.5 Td (- Industrial Machine Failure Prediction \(Python, Scikit-learn, SMOTE, Streamlit\)) Tj ET
+BT /F1 9.5 Tf 48 403 Td () Tj ET
+BT /F1 9.5 Tf 48 389.5 Td (TECHNICAL SKILLS) Tj ET
+BT /F1 9.5 Tf 48 376 Td (- Networking: TCP/IP, DNS, DHCP, Routing, Switching, VLANs, Firewalls, VPN, QoS) Tj ET
+BT /F1 9.5 Tf 48 362.5 Td (- Cloud & DevOps: Docker, Compose, Kubernetes, Jenkins, GitHub Actions, Terraform, Ansible) Tj ET
+BT /F1 9.5 Tf 48 349 Td (- Systems & Monitoring: Linux, Ubuntu, Bash, Nginx, Prometheus, Grafana, Wireshark) Tj ET
+BT /F1 9.5 Tf 48 335.5 Td (- Dev & Architecture: Python, React.js, Node.js, Express, Spring Boot, MongoDB, RabbitMQ) Tj ET
+BT /F1 9.5 Tf 48 322 Td () Tj ET
+BT /F1 9.5 Tf 48 308.5 Td ([Note: Placeholder CV generated for portfolio preview. Replace public/Adem_Ben_Mansour_CV.pdf]) Tj ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+6 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000003203 00000 n 
+0000003273 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+3348
+%%EOF
